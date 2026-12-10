@@ -348,6 +348,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Lifestyle & Entertainment
 - [ai-divination-skills](./plugins/ai-divination-skills)
+- [Claude Wrapped](https://github.com/musfaa/claudewrapped) - Spotify Wrapped for Claude Code: a yearly recap of your tokens, models, projects and streaks as shareable story slides, popping up by itself every December 3.
 
 ### Security, Compliance, & Legal
 - [ai-ethics-governance-specialist](./plugins/ai-ethics-governance-specialist)
